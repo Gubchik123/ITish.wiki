@@ -1,3 +1,5 @@
+<img title="ITish" alt="Header project image" width="100%" src="https://raw.githubusercontent.com/Gubchik123/ITish/master/md_images/readme_header.png">
+
 # 1. Introduction
 
 Blog site "ITish".
