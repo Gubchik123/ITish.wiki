@@ -281,7 +281,7 @@ ITish
 
 ## 2.10. Database structure
 
-<img title="DB" alt="Database structure image" src="./md_images/db_structure.jpg">
+<img title="DB" alt="Database structure image" width="100%" src="https://raw.githubusercontent.com/Gubchik123/ITish/master/md_images/db_structure.jpg">
 
 # 3. Technology stack
 
